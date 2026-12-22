@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Свод эколога">
+  <title>Свод эколога</title>
+  <rect width="64" height="64" rx="15" fill="#4F6B3D"/>
+  <rect x="18.5" y="11" width="27" height="42" rx="5.5" fill="none" stroke="#FFFFFF" stroke-width="4.8"/>
+  <path d="M27.4 37.4C26.6 29.2 32.3 22.8 42 20.5C42.8 29.3 37.2 35.8 28.6 37.2L27.4 37.4Z" fill="#FFFFFF"/>
+</svg>
